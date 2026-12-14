@@ -4,7 +4,6 @@ import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
 import WordByWordReveal from "@/components/animation/WordByWordReveal";
 import ParallaxImage from "@/components/animation/ParallaxImage";
-import AutoFillText from "@/components/animation/AutoFillText";
 import AppearOnScroll from "@/components/animation/AppearOnScroll";
 import Media from "@/components/kit/Media";
 
@@ -21,6 +20,7 @@ const CARD_CONFIG = [
 
 type HeroBillboardBrandFloatingCardsProps = {
   brand: string;
+  headline?: string;
   description: string;
   primaryButton: { text: string; href: string };
   secondaryButton: { text: string; href: string };
@@ -30,6 +30,7 @@ type HeroBillboardBrandFloatingCardsProps = {
 
 const HeroBillboardBrandFloatingCards = ({
   brand,
+  headline = "Slow is the luxury.",
   description,
   primaryButton,
   secondaryButton,
@@ -71,7 +72,21 @@ const HeroBillboardBrandFloatingCards = ({
 
       <div className="flex flex-col gap-10 md:gap-12 w-full max-w-6xl px-6 mx-auto">
         <div className="flex flex-col items-end gap-5">
-          <AutoFillText className="w-full font-semibold" paddingY="">{brand}</AutoFillText>
+          <div className="flex flex-col items-end gap-3 w-full">
+            <AppearOnScroll variant="fade">
+              <div className="inline-flex items-center gap-2 px-3.5 py-1 text-xs font-semibold tracking-widest uppercase rounded-full bg-accent/15 text-accent border border-accent/25">
+                <span className="w-2 h-2 rounded-full bg-accent animate-pulse" />
+                {brand}
+              </div>
+            </AppearOnScroll>
+
+            <WordByWordReveal
+              text={headline}
+              variant={textAnimation}
+              tag="h1"
+              className="w-full text-5xl sm:text-7xl md:text-8xl lg:text-9xl font-serif leading-[1.02] text-right font-medium tracking-tight text-balance text-foreground"
+            />
+          </div>
 
           <WordByWordReveal
             text={description}
