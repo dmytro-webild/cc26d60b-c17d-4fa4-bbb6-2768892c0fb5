@@ -35,7 +35,7 @@ export default function HomePage() {
             text: "Learn More",
             href: "#gallery"
           }}
-          imageSrc="photo://moody close-up pour-over coffee brewing into ceramic cup with steam"
+          imageSrc="https://img.b2bpic.net/free-photo/steaming-hot-beverage-cozy-cup_84443-84352.jpg"
           floatingCards={[
             {
               imageSrc: "https://img.b2bpic.net/free-photo/two-big-hermetic-packages-with-blank-labels-presented-front-craft-paper-bag-rustic-wooden-brick-red-table_346278-406.jpg",
