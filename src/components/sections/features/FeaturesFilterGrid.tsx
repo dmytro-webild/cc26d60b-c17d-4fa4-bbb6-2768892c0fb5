@@ -31,6 +31,8 @@ const itemVariants = {
 type FilterItem = {
   name: string;
   category: string;
+  price?: string;
+  tastingNotes?: string;
 } & ({ imageSrc: string; videoSrc?: never } | { videoSrc: string; imageSrc?: never });
 
 type FeaturesFilterGridProps = {
@@ -137,8 +139,16 @@ const FeaturesFilterGrid = ({
                       ) : (
                         <Media src={item.imageSrc} alt="" loading="lazy" decoding="async" className="w-full aspect-3/4 object-cover rounded" />
                       )}
-                      <div className="absolute bottom-1 xl:bottom-2 2xl:bottom-3 inset-x-1 xl:inset-x-2 2xl:inset-x-3 card rounded p-1 xl:p-2 2xl:p-3">
-                        <h4 className="text-xl md:text-2xl 2xl:text-3xl text-center truncate">{item.name}</h4>
+                      <div className="absolute bottom-1 xl:bottom-2 2xl:bottom-3 inset-x-1 xl:inset-x-2 2xl:inset-x-3 card rounded p-2 md:p-3 flex flex-col gap-0.5">
+                        <div className="flex items-center justify-between gap-1">
+                          <h4 className="text-lg md:text-xl 2xl:text-2xl font-serif font-semibold truncate">{item.name}</h4>
+                          {item.price && (
+                            <span className="text-sm md:text-base font-bold text-accent shrink-0">{item.price}</span>
+                          )}
+                        </div>
+                        {item.tastingNotes && (
+                          <p className="text-xs md:text-sm text-foreground/80 line-clamp-1 italic font-sans">{item.tastingNotes}</p>
+                        )}
                       </div>
                     </div>
                   </div>

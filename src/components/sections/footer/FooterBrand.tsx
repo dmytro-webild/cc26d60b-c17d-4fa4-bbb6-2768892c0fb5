@@ -18,12 +18,12 @@ type FooterColumn = {
 
 const FooterLinkItem = ({ label, href, onClick }: FooterLink) => {
   return (
-    <div className="flex items-center gap-2 text-base">
-      <ChevronRight className="size-4" strokeWidth={3} aria-hidden="true" />
+    <div className="flex items-center gap-2 text-base text-[#f3eadb]">
+      <ChevronRight className="size-4 text-[#f3eadb]" strokeWidth={2.5} aria-hidden="true" />
       <a
         href={href}
         onClick={onClick}
-        className="text-base text-primary-foreground font-semibold hover:opacity-75 transition-opacity cursor-pointer"
+        className="text-base text-[#f3eadb] font-medium hover:text-white transition-colors cursor-pointer"
       >
         {label}
       </a>
@@ -42,10 +42,10 @@ const FooterBrand = ({
     <footer
       data-section="footer"
       aria-label="Site footer"
-      className="w-full py-15 mt-20 rounded-t-lg overflow-hidden bg-primary text-primary-foreground"
+      className="w-full py-15 mt-20 rounded-t-lg overflow-hidden bg-primary text-[#f3eadb]"
     >
       <div className="w-full max-w-6xl px-6 mx-auto flex flex-col gap-10 md:gap-20">
-        <AutoFillText className="font-semibold">{brand}</AutoFillText>
+        <AutoFillText className="font-semibold text-[#f3eadb]">{brand}</AutoFillText>
 
         <div
           className={cn(

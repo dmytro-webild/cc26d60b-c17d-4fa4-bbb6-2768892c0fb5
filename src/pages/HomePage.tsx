@@ -6,23 +6,26 @@ import PricingBeanClub from "@/components/sections/pricing/PricingBeanClub";
 import ContactBar from "@/components/sections/contact/ContactBar";
 import AuroraBackground from "@/components/backgrounds/AuroraBackground";
 import LoaderSwirl from "@/components/loaders/LoaderSwirl";
+import PinnedScrollIllustration from "@/components/animation/PinnedScrollIllustration";
+import ParallaxFloatingElements from "@/components/animation/ParallaxFloatingElements";
 import { Mail, MessageCircle, Phone } from "lucide-react";
 
 export default function HomePage() {
   return (
     <>
-      <AuroraBackground
-        className="fixed"
-      />
+      <AuroraBackground className="fixed" />
 
-      <LoaderSwirl
+      <LoaderSwirl />
 
-      />
+      <PinnedScrollIllustration />
+
+      <ParallaxFloatingElements />
 
       <div id="hero" data-webild-section="HeroBillboardBrandFloatingCards" data-webild-section-id="HeroBillboardBrandFloatingCards-1" data-section="hero">
         <HeroBillboardBrandFloatingCards
           textAnimation="fade-blur"
           brand="Tidal Coffee Co."
+          headline="Slow is the luxury."
           description="Small-batch coffee, roasted for the moments you don't rush."
           primaryButton={{
             text: "Explore Roast",
@@ -32,7 +35,7 @@ export default function HomePage() {
             text: "Learn More",
             href: "#gallery"
           }}
-          videoSrc="https://videos.pexels.com/video-files/9869605/9869605-sd_960_506_25fps.mp4"
+          imageSrc="photo://moody close-up pour-over coffee brewing into ceramic cup with steam"
           floatingCards={[
             {
               imageSrc: "https://img.b2bpic.net/free-photo/two-big-hermetic-packages-with-blank-labels-presented-front-craft-paper-bag-rustic-wooden-brick-red-table_346278-406.jpg",
@@ -140,41 +143,57 @@ export default function HomePage() {
             {
               name: "Morning Tide",
               category: "Whole Bean",
+              price: "$18",
+              tastingNotes: "citrus, honey",
               imageSrc: "https://img.b2bpic.net/free-photo/coffee-composition-with-bag-coffee-beans_23-2147671464.jpg"
             },
             {
               name: "Low Tide",
               category: "Whole Bean",
+              price: "$19",
+              tastingNotes: "caramel, almond",
               imageSrc: "https://img.b2bpic.net/free-photo/mocha-cup-bean-coffee-espresso_1323-10.jpg"
             },
             {
               name: "Deep Water",
               category: "Whole Bean",
+              price: "$20",
+              tastingNotes: "dark chocolate, smoke",
               imageSrc: "https://img.b2bpic.net/free-photo/close-up-coffee-beans-organic-background_23-2148872803.jpg"
             },
             {
               name: "Monthly Letter",
               category: "Subscriptions",
+              price: "$15",
+              tastingNotes: "monthly newsletter & brew guide",
               imageSrc: "https://img.b2bpic.net/free-photo/blank-white-paper-gift-boxes-wooden-floor_1150-34374.jpg"
             },
             {
               name: "Pour-Over Dripper",
               category: "Equipment",
+              price: "$32",
+              tastingNotes: "ceramic conical dripper, precise flow",
               imageSrc: "https://img.b2bpic.net/free-photo/close-up-making-coffee-process_23-2148366531.jpg"
             },
             {
               name: "Manual Grinder",
               category: "Equipment",
+              price: "$65",
+              tastingNotes: "precision stainless steel burr set",
               imageSrc: "https://img.b2bpic.net/free-photo/top-view-fresh-roasted-coffee-beans-falling-out-burlap-bag-red-background_141793-25505.jpg"
             },
             {
               name: "Moka Pot",
               category: "Equipment",
+              price: "$45",
+              tastingNotes: "classic stovetop espresso brewing",
               imageSrc: "https://img.b2bpic.net/free-photo/coffee-concept-with-bag-moka-pot_23-2147671409.jpg"
             },
             {
               name: "Brew Gear Set",
               category: "Equipment",
+              price: "$110",
+              tastingNotes: "complete artisanal pour-over kit",
               imageSrc: "https://img.b2bpic.net/free-photo/ordered-composition-baking-tools_23-2150096557.jpg"
             }
           ]}
